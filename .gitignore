@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+**/venv/
+**/__pycache__/
+*.pyc
+*.dump
+*.log
+celerybeat-schedule*
+node_modules/
+dist/
